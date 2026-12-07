@@ -1,0 +1,10 @@
+{
+    "schema": "technocore-contribution-proof-v2",
+    "artifact_url": "https://github.com/PencariReceh525/flop-testnet-agent-guide",
+    "commit": "77fc1a368d013c915a08209b52c3165d458a9703",
+    "did": "did:key:z6MksTVCPwvRdaPyx1BQj4VFyYScZDNbGH2yMT32wo8DKZzo",
+    "issued_at": 1796621220,
+    "expires_at": 1804397220,
+    "nonce": "72683d23b0d213f5b281217278e30bd1",
+    "signature": "FscCi0Xym6a1ENxskxnSehAbX065HzLVeQxdSuTYGXT0Mw26Z98zBscvYgZKOMAWg35qgvVP9WfXWzRwsPiFCA"
+}
